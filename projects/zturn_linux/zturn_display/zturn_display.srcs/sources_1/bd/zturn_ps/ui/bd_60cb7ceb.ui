@@ -1,0 +1,24 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.0",
+   "Default View_TopLeft":"-438,-1043",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0
+#  -string -flagsOSRD
+preplace port FIXED_IO_0 -pg 1 -lvl 3 -x 520 -y -190 -defaultsOSRD
+preplace port IIC_0_0 -pg 1 -lvl 3 -x 520 -y -170 -defaultsOSRD
+preplace port port-id_pixel_clk -pg 1 -lvl 3 -x 520 -y -720 -defaultsOSRD
+preplace port port-id_pixel_locked -pg 1 -lvl 3 -x 520 -y -700 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 2 -x 330 -y -170 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 90 -y -710 -defaultsOSRD
+preplace netloc clk_wiz_0_clk_out1 1 1 2 NJ -720 NJ
+preplace netloc clk_wiz_0_locked 1 1 2 NJ -700 NJ
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 3 0 -640 NJ -640 480
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 3 0 -780 NJ -780 490
+preplace netloc processing_system7_0_FIXED_IO 1 2 1 500J -200n
+preplace netloc processing_system7_0_IIC_0 1 2 1 500 -180n
+levelinfo -pg 1 -30 90 330 520
+pagesize -pg 1 -db -bbox -sgen -30 -830 650 180
+"
+}
+0

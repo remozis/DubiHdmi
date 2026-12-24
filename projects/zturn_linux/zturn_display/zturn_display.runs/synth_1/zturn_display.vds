@@ -1,0 +1,486 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 20-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Sun Dec 20 13:57:14 2026
+# Process ID         : 5700
+# Current directory  : C:/FPGA/zturn_display/zturn_display.runs/synth_1
+# Command line       : vivado.exe -log zturn_display.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source zturn_display.tcl
+# Log file           : C:/FPGA/zturn_display/zturn_display.runs/synth_1/zturn_display.vds
+# Journal file       : C:/FPGA/zturn_display/zturn_display.runs/synth_1\vivado.jou
+# Running On         : RemoPC
+# Platform           : Windows 11
+# Operating System   : 22631
+# Processor Detail   : Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz
+# CPU Frequency      : 3696 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 137319 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 145908 MB
+# Available Virtual  : 131156 MB
+#-----------------------------------------------------------
+source zturn_display.tcl -notrace
+create_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 584.520 ; gain = 303.566
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.2/Vivado/data/ip'.
+Command: synth_design -top zturn_display -part xc7z020clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 874.035 ; gain = 224.020 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 5452
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1472.105 ; gain = 593.926
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'zturn_display' [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zturn_display.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'zturn_ps_sv' [C:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/zturn_ps_sv.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'zturn_ps' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/synth/zturn_ps.v:13]
+INFO: [Synth 8-6157] synthesizing module 'zturn_ps_clk_wiz_0_1' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1.v:66]
+INFO: [Synth 8-6157] synthesizing module 'zturn_ps_clk_wiz_0_1_clk_wiz' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1_clk_wiz.v:66]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_ADV' [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:95724]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 9.625000e+00 - type: double 
+	Parameter CLKFBOUT_PHASE bound to: 0.000000e+00 - type: double 
+	Parameter CLKFBOUT_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKIN1_PERIOD bound to: 1.000000e+01 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 6.250000e+00 - type: double 
+	Parameter CLKOUT0_DUTY_CYCLE bound to: 5.000000e-01 - type: double 
+	Parameter CLKOUT0_PHASE bound to: 0.000000e+00 - type: double 
+	Parameter CLKOUT0_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT4_CASCADE bound to: FALSE - type: string 
+	Parameter COMPENSATION bound to: ZHOLD - type: string 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_ADV' (0#1) [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:95724]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'zturn_ps_clk_wiz_0_1_clk_wiz' (0#1) [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1_clk_wiz.v:66]
+INFO: [Synth 8-6155] done synthesizing module 'zturn_ps_clk_wiz_0_1' (0#1) [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1.v:66]
+INFO: [Synth 8-6157] synthesizing module 'zturn_ps_processing_system7_0_0' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'processing_system7_v5_5_10_processing_system7' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+INFO: [Synth 8-6157] synthesizing module 'BIBUF' [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:2325]
+INFO: [Synth 8-6155] done synthesizing module 'BIBUF' (0#1) [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:2325]
+INFO: [Synth 8-6157] synthesizing module 'PS7' [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:148307]
+INFO: [Synth 8-6155] done synthesizing module 'PS7' (0#1) [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:148307]
+INFO: [Synth 8-6155] done synthesizing module 'processing_system7_v5_5_10_processing_system7' (0#1) [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+INFO: [Synth 8-7071] port 'M_AXI_GP0_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'M_AXI_GP1_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'S_AXI_GP0_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'S_AXI_GP1_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'S_AXI_ACP_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'S_AXI_HP0_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'S_AXI_HP1_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'S_AXI_HP2_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'S_AXI_HP3_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'DMA0_RSTN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'DMA1_RSTN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'DMA2_RSTN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7071] port 'DMA3_RSTN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-7023] instance 'inst' of module 'processing_system7_v5_5_10_processing_system7' has 685 connections declared, but only 672 given [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:164]
+INFO: [Synth 8-6155] done synthesizing module 'zturn_ps_processing_system7_0_0' (0#1) [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/synth/zturn_ps_processing_system7_0_0.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'zturn_ps' (0#1) [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/synth/zturn_ps.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'zturn_ps_sv' (0#1) [C:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/zturn_ps_sv.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'IOBUF' [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:87508]
+INFO: [Synth 8-6155] done synthesizing module 'IOBUF' (0#1) [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:87508]
+INFO: [Synth 8-6157] synthesizing module 'video_pipeline' [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/video_pipeline.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'video_timing' [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/video_timing.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'video_timing' (0#1) [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/video_timing.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'video_pattern' [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/video_pattern.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'video_pattern' (0#1) [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/video_pattern.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'video_pipeline' (0#1) [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/video_pipeline.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'zt_video_out' [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zt_video_out.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ODDR' [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:117076]
+	Parameter DDR_CLK_EDGE bound to: SAME_EDGE - type: string 
+	Parameter INIT bound to: 1'b0 
+	Parameter SRTYPE bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'ODDR' (0#1) [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:117076]
+INFO: [Synth 8-6155] done synthesizing module 'zt_video_out' (0#1) [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zt_video_out.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'zturn_display' (0#1) [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zturn_display.sv:3]
+WARNING: [Synth 8-7129] Port rgb[18] in module zt_video_out is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zt_video_out.sv:3]
+WARNING: [Synth 8-7129] Port rgb[17] in module zt_video_out is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zt_video_out.sv:3]
+WARNING: [Synth 8-7129] Port rgb[16] in module zt_video_out is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zt_video_out.sv:3]
+WARNING: [Synth 8-7129] Port rgb[9] in module zt_video_out is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zt_video_out.sv:3]
+WARNING: [Synth 8-7129] Port rgb[8] in module zt_video_out is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zt_video_out.sv:3]
+WARNING: [Synth 8-7129] Port rgb[2] in module zt_video_out is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zt_video_out.sv:3]
+WARNING: [Synth 8-7129] Port rgb[1] in module zt_video_out is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zt_video_out.sv:3]
+WARNING: [Synth 8-7129] Port rgb[0] in module zt_video_out is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zt_video_out.sv:3]
+WARNING: [Synth 8-7129] Port ENET0_GMII_COL in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_CRS in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RX_DV in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RX_ER in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[7] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[6] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[5] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[4] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[3] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[1] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[0] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_COL in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_CRS in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RX_DV in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RX_ER in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[7] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[6] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[5] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[4] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[3] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[1] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[0] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_GP0_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_GP0_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_GP1_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_GP1_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_ACP_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_ACP_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP0_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP0_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP1_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP1_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP2_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP2_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP3_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP3_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG3_N in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG2_N in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG1_N in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG0_N in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[31] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[30] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[29] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[28] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[27] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[26] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[25] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[24] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[23] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[22] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[21] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[20] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[19] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[18] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[17] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[16] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[15] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[14] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[13] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[12] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[11] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[10] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[9] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[8] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[7] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[6] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[5] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[4] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[3] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[1] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[0] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_VALID in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[3] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[1] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[0] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port sw_n[3] in module zturn_display is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zturn_display.sv:3]
+WARNING: [Synth 8-7129] Port sw_n[2] in module zturn_display is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zturn_display.sv:3]
+WARNING: [Synth 8-7129] Port sw_n[1] in module zturn_display is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zturn_display.sv:3]
+WARNING: [Synth 8-7129] Port sw_n[0] in module zturn_display is either unconnected or has no load [C:/FPGA/zturn_display/zturn_display.srcs/sources_1/new/zturn_display.sv:3]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1604.965 ; gain = 726.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1604.965 ; gain = 726.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1604.965 ; gain = 726.785
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1604.965 ; gain = 730.930 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1604.965 ; gain = 730.930 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1604.965 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 4 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.033 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.156 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1604.965 ; gain = 954.949 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.906 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/zturn_ps_processing_system7_0_0.xdc] for cell 'u_ps/inst/processing_system7_0/inst'
+Finished Parsing XDC File [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/zturn_ps_processing_system7_0_0.xdc] for cell 'u_ps/inst/processing_system7_0/inst'
+INFO: [Netlist 29-5289] Parse XDC File c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/zturn_ps_processing_system7_0_0.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.546 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/zturn_ps_processing_system7_0_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/zturn_display_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/zturn_display_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1_board.xdc] for cell 'u_ps/inst/clk_wiz_0/inst'
+Finished Parsing XDC File [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1_board.xdc] for cell 'u_ps/inst/clk_wiz_0/inst'
+INFO: [Netlist 29-5289] Parse XDC File c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1_board.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1.xdc] for cell 'u_ps/inst/clk_wiz_0/inst'
+Finished Parsing XDC File [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1.xdc] for cell 'u_ps/inst/clk_wiz_0/inst'
+INFO: [Netlist 29-5289] Parse XDC File c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Timing 38-2] Deriving generated clocks
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.573 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [C:/FPGA/zturn_display/zturn_display.srcs/constrs_1/new/zturn.xdc]
+Finished Parsing XDC File [C:/FPGA/zturn_display/zturn_display.srcs/constrs_1/new/zturn.xdc]
+INFO: [Netlist 29-5289] Parse XDC File C:/FPGA/zturn_display/zturn_display.srcs/constrs_1/new/zturn.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.042 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/FPGA/zturn_display/zturn_display.srcs/constrs_1/new/zturn.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/zturn_display_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/zturn_display_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/FPGA/zturn_display/zturn_display.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/FPGA/zturn_display/zturn_display.runs/synth_1/dont_touch.xdc]
+INFO: [Netlist 29-5289] Parse XDC File C:/FPGA/zturn_display/zturn_display.runs/synth_1/dont_touch.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/FPGA/zturn_display/zturn_display.runs/synth_1/dont_touch.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/zturn_display_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/zturn_display_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.059 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1_late.xdc] for cell 'u_ps/inst/clk_wiz_0/inst'
+Finished Parsing XDC File [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1_late.xdc] for cell 'u_ps/inst/clk_wiz_0/inst'
+INFO: [Netlist 29-5289] Parse XDC File c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1_late.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Completed Processing XDC Constraints
+
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.695 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1604.965 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 2 instances
+
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1604.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1604.965 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1604.965 ; gain = 726.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1604.965 ; gain = 726.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1604.965 ; gain = 726.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1604.965 ; gain = 726.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   11 Bit       Adders := 1     
++---Registers : 
+	               16 Bit    Registers := 1     
+	               11 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input   24 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port ENET0_GMII_COL in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_CRS in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RX_DV in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RX_ER in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[7] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[6] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[5] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[4] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[3] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/FPGA/zturn_display/zturn_display.gen/sources_1/bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1691.051 ; gain = 812.871
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 1977.723 ; gain = 1099.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 1997.957 ; gain = 1119.777
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2001.465 ; gain = 1123.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2284.816 ; gain = 1406.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2284.816 ; gain = 1406.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2284.816 ; gain = 1406.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2284.816 ; gain = 1406.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2284.816 ; gain = 1406.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2284.816 ; gain = 1406.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----------+------+
+|      |Cell       |Count |
++------+-----------+------+
+|1     |BIBUF      |   130|
+|2     |BUFG       |     3|
+|3     |CARRY4     |    10|
+|4     |LUT1       |   270|
+|5     |LUT2       |     8|
+|6     |LUT3       |     4|
+|7     |LUT4       |     6|
+|8     |LUT5       |    10|
+|9     |LUT6       |    17|
+|10    |MMCME2_ADV |     1|
+|11    |ODDR       |     1|
+|12    |PS7        |     1|
+|13    |FDPE       |     2|
+|14    |FDRE       |    55|
+|15    |FDSE       |     1|
+|16    |IOBUF      |     2|
+|17    |OBUF       |    23|
++------+-----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2284.816 ; gain = 1406.637
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 10 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:26 . Memory (MB): peak = 2284.816 ; gain = 1406.637
+Synthesis Optimization Complete : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 2284.816 ; gain = 1406.637
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2284.816 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.102 . Memory (MB): peak = 2284.816 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2284.816 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.103 . Memory (MB): peak = 2284.816 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2284.816 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2284.816 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2284.816 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 14 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 2289.902 ; gain = 5.086 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2289.902 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.043 . Memory (MB): peak = 2289.906 ; gain = 5.090 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.159 . Memory (MB): peak = 2289.906 ; gain = 5.090 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2289.906 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.856 . Memory (MB): peak = 2289.914 ; gain = 0.008 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2289.914 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.466 . Memory (MB): peak = 2297.559 ; gain = 7.645 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2297.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2297.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 2297.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.045 . Memory (MB): peak = 2297.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2297.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2297.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2297.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2297.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 2297.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.578 . Memory (MB): peak = 2297.559 ; gain = 7.645 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2297.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2297.559 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 2 instances
+
+Synth Design complete | Checksum: 7fe638f5
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+132 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:32 ; elapsed = 00:00:36 . Memory (MB): peak = 2297.598 ; gain = 1647.582
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2297.598 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/FPGA/zturn_display/zturn_display.runs/synth_1/zturn_display.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file zturn_display_utilization_synth.rpt -pb zturn_display_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 20 13:58:00 2026...

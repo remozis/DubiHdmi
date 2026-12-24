@@ -1,0 +1,10 @@
+verilog xil_defaultlib -i "../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef" --include "C:/AMDDesignTools/2026.2/Vivado/data/xilinx_vip/include" --include "../../../../zturn_display.gen/sources_1/bd/zturn_ps/ipshared/c730/hdl" --include "../../../../zturn_display.gen/sources_1/bd/zturn_ps/ipshared/ac2f/hdl" --include "../../../../zturn_display.gen/sources_1/bd/zturn_ps/ipshared/7629" \
+"../../../bd/zturn_ps/ip/zturn_ps_processing_system7_0_0/sim/zturn_ps_processing_system7_0_0.v" \
+"../../../bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1_clk_wiz.v" \
+"../../../bd/zturn_ps/ip/zturn_ps_clk_wiz_0_1/zturn_ps_clk_wiz_0_1.v" \
+"../../../bd/zturn_ps/sim/rtl/zturn_ps.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

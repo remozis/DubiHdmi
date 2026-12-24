@@ -1,0 +1,7 @@
+//arch = zynq; split = false; format = BIN
+the_ROM_image:
+{
+	[bootloader]bin_sources/fsbl.elf
+	bin_sources/hdmi_out_wrapper.bit
+	bin_sources/u-boot.elf
+}

@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"zturn_ps": {
+			"proto_instances": {
+			}
+		}
+	}
+}

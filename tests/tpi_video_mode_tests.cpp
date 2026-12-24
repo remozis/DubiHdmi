@@ -22,4 +22,11 @@ constexpr bool rejectsInvalid() {
            output == sentinel;
 }
 static_assert(rejectsInvalid());
+constexpr bool matches1200() {
+    TpiVideoModeBytes encoded{};
+    return !encodeTpiVideoMode(mode1920x1200, 5995, encoded) &&
+           encodeTpiVideoModeRounded(mode1920x1200, encoded) &&
+           encoded == TpiVideoModeBytes{0x28, 0x3c, 0x6b, 0x17, 0x20, 0x08, 0xd3, 0x04};
+}
+static_assert(matches1200());
 int main() { return 0; }

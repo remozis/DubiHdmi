@@ -47,8 +47,8 @@ bash hardware/tests/run_sim.sh iverilog
 
 The RTL tests check both modes, including every pixel in a full frame,
 frame wrap, color bars, synchronization, RGB565 registration and reset.
-Native tests validate the C++ timings and 1080p60 transmitter timing
-words. Run the RTL tests using the simulator on the development workstation. For the full hardware build, see
+Native tests validate both C++ timings, the transmitter timing words,
+and the asynchronous SiI9022A configuration/error paths. Run the RTL tests using the simulator on the development workstation. For the full hardware build, see
 [Z-turn integration](hardware/zturn_v1/README.md).
 The hardware bench is separate from the current Golden release.
 
@@ -56,7 +56,8 @@ The hardware bench is separate from the current Golden release.
 
 1. Build and verify the reference-cross-checked physical wrapper, clock
    generation and constraints, then test by JTAG.
-2. Implement transmitter initialization, EDID and ARM application composition.
+2. [Isolated transmitter initialization and ARM composition](software/zturn_v1/README.md)
+   are implemented; physical JTAG acceptance and EDID are next.
 3. Extend managed boot to include a signed bitstream and verify recovery
    from failed FPGA configurations. Only then deploy the combined package
    through Golden.

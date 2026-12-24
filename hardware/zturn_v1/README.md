@@ -90,16 +90,15 @@ system-level timing or electrical validation is implied.
    over a running Golden.
 3. Verify the 100 MHz FCLK, clock-wizard lock and the appropriate pixel
    clock; confirm the HDMI transmitter identity at 0x3B.
-4. Implement a bounded, injected I2C register interface and explicit
-   transmitter initialization application (including power-up/mute,
-   input format and mode-dependent timing). Validate against the
-   earlier reference and actual device readback; do not use the old
-   shared-reset GPIO writes or unbounded polling loop.
+4. Build and run the [isolated ARM transmitter bench](../../software/zturn_v1/README.md)
+   with bounded injected I2C and mode-dependent initialization; verify
+   actual transmitter readback. Do not use the old shared-reset GPIO
+   writes or unbounded polling loop.
 5. Reproduce the displayed 1920x1200 color bars, then test 1080p60.
 6. Only after the JTAG bench passes, extend the generic Golden/DubiZynq
    deployment to authenticate and configure PL with a compatible PS
    profile and verified rollback, before launching a signed HDMI app.
 
-This change supplies the **hardware bench and pure 1080p60 timing word
-encoder**. There is no ARM transmitter driver, framebuffer, managed
-bitstream package, SD boot change, or automatic board programming.
+The hardware bench and fixed-mode ARM transmitter bench are separate
+from Golden. There is no framebuffer, managed bitstream package, SD
+boot change, or automatic board programming.

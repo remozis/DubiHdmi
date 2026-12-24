@@ -2,8 +2,8 @@
 
 Independent HDMI display controller application for the Dubi embedded
 platform. The first target is the original MYIR Z-turn V1, starting with a
-1080p60 color-bar raster. Development version 0.1.0; not yet a bootable or
-deployable HDMI application.
+1080p60 color-bar raster. Development version 0.1.0; separate Z-turn hardware
+bench, not yet a bootable or deployable HDMI application.
 
 ## Layout and ownership
 
@@ -29,7 +29,9 @@ Do not put HDMI-specific logic in Golden.
 
 Pixel clock: 148.5 MHz, progressive scan, positive H/V sync.
 The raster produces logical RGB888 eight color bars and data enable.
-No physical I/O encoding or clock generation is included yet.
+The Z-turn hardware bench implements RGB565 output and a source-synchronous
+pixel clock, with 1080p60 or the previously demonstrated 1920x1200 mode
+selected at build time.
 
 ## Run tests
 
@@ -43,16 +45,17 @@ bash hardware/tests/run_sim.sh xsim
 bash hardware/tests/run_sim.sh iverilog
 ```
 
-The RTL test verifies every pixel of a complete frame, frame wrap,
-color bars, horizontal/vertical sync and reset. A native test validates
-the corresponding C++ timing definition. Run both before integrating
-with external pins. This repository does not yet include a hardware
-clock/constraint wrapper; see [Z-turn integration](hardware/zturn_v1/README.md).
+The RTL tests check both modes, including every pixel in a full frame,
+frame wrap, color bars, synchronization, RGB565 registration and reset.
+Native tests validate the C++ timings and 1080p60 transmitter timing
+words. Run the RTL tests using the simulator on the development workstation. For the full hardware build, see
+[Z-turn integration](hardware/zturn_v1/README.md).
+The hardware bench is separate from the current Golden release.
 
 ## Next milestones
 
-1. Verify board pin map and transmitter input mode; implement the physical
-   wrapper, clock generation and constraints, and test via JTAG.
+1. Build and verify the reference-cross-checked physical wrapper, clock
+   generation and constraints, then test by JTAG.
 2. Implement transmitter initialization, EDID and ARM application composition.
 3. Extend managed boot to include a signed bitstream and verify recovery
    from failed FPGA configurations. Only then deploy the combined package

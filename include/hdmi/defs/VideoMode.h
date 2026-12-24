@@ -27,4 +27,7 @@ struct VideoMode {
 inline constexpr VideoMode mode1080p60 {
     148500000, 1920, 88, 44, 148, 1080, 4, 5, 36, true, true
 };
+inline constexpr VideoMode mode1920x1200 {
+    154000000, 1920, 48, 32, 80, 1200, 3, 6, 26, true, false
+};
 }

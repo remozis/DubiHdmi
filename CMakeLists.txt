@@ -15,3 +15,22 @@ if(DUBIHDMI_WITH_NATIVE_TESTS)
     target_link_libraries(dubihdmi_tpi_video_mode_tests PRIVATE dubihdmi_video)
     add_test(NAME dubihdmi_tpi_video_mode_tests COMMAND dubihdmi_tpi_video_mode_tests)
 endif()
+
+# Retain the standalone timing tests for consumers without Dubi dependencies.
+option(DUBIHDMI_WITH_DRIVER_TESTS "Build SiI9022A driver tests (requires DubiCore and DubiHardware)" ON)
+set(DUBIHDMI_CORE_INCLUDE "${CMAKE_CURRENT_SOURCE_DIR}/../DubiCore/include" CACHE PATH "DubiCore headers")
+set(DUBIHDMI_HARDWARE_INCLUDE "${CMAKE_CURRENT_SOURCE_DIR}/../DubiHardware/include" CACHE PATH "DubiHardware headers")
+if(DUBIHDMI_WITH_NATIVE_TESTS AND DUBIHDMI_WITH_DRIVER_TESTS)
+    foreach(header IN ITEMS "${DUBIHDMI_CORE_INCLUDE}/exec/interfaces/IExecutor.h"
+                            "${DUBIHDMI_HARDWARE_INCLUDE}/i2c/interfaces/II2cMasterBus.h")
+        if(NOT EXISTS "${header}")
+            message(FATAL_ERROR "Missing ${header}; set the include path or disable DUBIHDMI_WITH_DRIVER_TESTS")
+        endif()
+    endforeach()
+    add_executable(dubihdmi_sii9022a_tests tests/sii9022a_tests.cpp)
+    target_link_libraries(dubihdmi_sii9022a_tests PRIVATE dubihdmi_video)
+    target_include_directories(dubihdmi_sii9022a_tests PRIVATE "${DUBIHDMI_CORE_INCLUDE}" "${DUBIHDMI_HARDWARE_INCLUDE}")
+    # Assertions implement the test contract, including Release configurations.
+    target_compile_options(dubihdmi_sii9022a_tests PRIVATE -UNDEBUG)
+    add_test(NAME dubihdmi_sii9022a_tests COMMAND dubihdmi_sii9022a_tests)
+endif()

@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef" \
+"../../../../zturn_display.srcs/sources_1/new/video_pattern.sv" \
+"../../../../zturn_display.srcs/sources_1/new/video_pipeline.sv" \
+"../../../../zturn_display.srcs/sources_1/new/video_timing.sv" \
+"../../../../zturn_display.srcs/sim_1/new/video_pipeline_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

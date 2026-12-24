@@ -49,7 +49,8 @@ class Tests(unittest.TestCase):
                 if artifact:
                     bsp = platform.bsp_path(component)
                     files = [bsp / n for n in ("include/xparameters.h", "include/xiicps.h",
-                        "include/xtime_l.h", "Xilinx.spec", "lib/libxil.a",
+                        "include/xiltimer.h", "include/xcortexa9_config.h",
+                        "Xilinx.spec", "lib/libxil.a",
                         "lib/libxilstandalone.a", "lib/libxiltimer.a")]
                     files.append(component / "zynq_fsbl/lscript.ld")
                     for f in files:
@@ -63,8 +64,20 @@ class Tests(unittest.TestCase):
         self.assertEqual(manifest["mode"], "1920x1200")
         result = platform.build(self.build_client(), self.hardware, self.workspace)
         self.assertTrue((result / "hdmi-hardware.json").is_file())
+        self.assertFalse((platform.bsp_path(result) / "include/xtime_l.h").exists())
         with self.assertRaises(RuntimeError):
             platform.build(self.build_client(), self.hardware, self.workspace)
+
+    def test_missing_sdt_timer_headers(self):
+        result = platform.build(self.build_client(), self.hardware, self.workspace)
+        bsp = platform.bsp_path(result)
+        for name in ("xiltimer.h", "xcortexa9_config.h"):
+            with self.subTest(header=name):
+                header = bsp / "include" / name
+                header.unlink()
+                with self.assertRaisesRegex(RuntimeError, name):
+                    platform.verify_platform(result)
+                header.write_text("fake")
 
     def test_bit_mismatch(self):
         (self.hardware / "zturn_hdmi.bit").write_bytes(b"WRONG")

@@ -66,6 +66,10 @@ Do not rerun into existing Vitis/output directories. The standalone
 platform uses the implemented HDMI XSA, and the builder checks that its
 embedded bitstream and mode report match the hardware artifacts. The
 mode is compiled into the ELF from the verified handoff manifest.
+The SDT BSP uses XilTimer (`xiltimer.h`) and the generated Cortex-A9
+CPU frequency (`xcortexa9_config.h`); legacy `xtime_l.h` is not required.
+The exclusive JTAG bench starts the shared global timer and verifies that
+it advances before using it for I2C timeouts.
 The build reuses the DubiZynq OCM-only ELF placement verifier; if the
 C++ ELF does not fit, the build fails rather than silently using DDR.
 Nothing is flashed. The new Vitis/ARM build has not run outside the
@@ -126,7 +130,7 @@ The serial bridge uses 115200 baud (8N1) if you want UART output.
 | 9 | Failure-cleanup TMDS-off verified | 0 on success |
 
 Driver error codes: 1 invalid mode, 2 queue rejected, 3 bus failure,
-4 wrong identity, 5 readback mismatch, 255 BSP/I2C setup failure.
+4 wrong identity, 5 readback mismatch, 255 BSP/I2C/timer setup failure.
 Hardware codes: 1 not initialized, 2 invalid transfer, 3 bus busy,
 4 NACK, 5 arbitration lost, 6 FIFO error, 7 timeout, 8 short receive.
 If failure cleanup is not verified, output state is unknown: power off

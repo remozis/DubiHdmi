@@ -68,7 +68,9 @@ def bsp_path(platform):
 
 def verify_platform(platform):
     bsp = bsp_path(platform)
-    for file in ("include/xparameters.h", "include/xiicps.h", "include/xtime_l.h", "Xilinx.spec",
+    # The SDT Cortex-A9 BSP exports XilTimer rather than legacy xtime_l.h.
+    for file in ("include/xparameters.h", "include/xiicps.h",
+                 "include/xiltimer.h", "include/xcortexa9_config.h", "Xilinx.spec",
                  "lib/libxil.a", "lib/libxilstandalone.a", "lib/libxiltimer.a"):
         require_file(bsp / file)
     require_file(Path(platform) / "zynq_fsbl/lscript.ld")

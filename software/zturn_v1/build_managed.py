@@ -164,7 +164,7 @@ def build(hardware, platform, toolchain_bin, zynq_root, core_include, hardware_i
         zynq = runpy.run_path(str(require_file(zynq_root/"software/zturn_v1/build_diagnostics.py")))
         application = zynq["StandaloneApplication"](
             HERE/"managed/main.cpp", (ROOT/"include", generated, zynq_root/"software/zturn_v1/include"),
-            version="1.1.0", mailbox=("dubi_hdmi_result",52))
+            version="1.1.1", mailbox=("dubi_hdmi_result",52))
         elf = zynq["build"](platform,toolchain_bin,output,diagnostic="golden",vid=vid,pid=pid,
             core_include=core_include,hardware_include=hardware_include,protocol_root=protocol_root,
             nanopb_source=nanopb_source,golden_root=golden_root,managed_public_key=managed_public_key,

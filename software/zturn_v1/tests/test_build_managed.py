@@ -48,6 +48,19 @@ class ManagedBitstreamTests(unittest.TestCase):
             with self.subTest(encoded=encoded),self.assertRaises(ValueError):
                 managed.expand(encoded,size)
 
+    def test_shared_reset_precedes_transmitter_configuration(self):
+        # Composition-root ordering guard, not a hardware simulation.
+        # USB PHY probing pulses the shared HDMI/USB reset on MIO51.
+        source = (HERE/"managed/main.cpp").read_text()
+        self.assertEqual(source.count("probeUsbPhy(phy,memory,result)"),1)
+        reset = source.index("probeUsbPhy(phy,memory,result)")
+        self.assertLess(source.index("managedBoot->adopt(frame)"),reset)
+        self.assertLess(reset,source.index("displayPs.prepare("))
+        self.assertLess(reset,source.index("programmer.program("))
+        self.assertLess(reset,source.index("transmitter.begin("))
+        self.assertLess(source.index("transmitter.begin("),source.index("connection.initialize()"))
+        self.assertLess(source.index("connection.initialize()"),source.index("managedBoot->confirmReady()"))
+
     def test_clock_profile(self):
         params={"PCW_FCLK0_PERIPHERAL_CLKSRC":"IO PLL",
                 "PCW_ACT_FPGA0_PERIPHERAL_FREQMHZ":"100.000000",

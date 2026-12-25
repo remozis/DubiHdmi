@@ -141,6 +141,12 @@ extern "C" [[noreturn]] void dubi_standalone_main(const std::uint8_t* bytes) {
     // staging area BEFORE any USB transport or updater can own that memory.
     using namespace hdmi::managed::bitstream;
     BspDelay delay;
+    // MIO51 is a BOARD-wide reset shared by USB, HDMI and Ethernet.
+    // Probe the USB PHY (including that reset) before either PL or
+    // transmitter startup. Subsequent USB enumeration/reconnect does
+    // not pulse MIO51 and must not invalidate configured video.
+    diagnostics::implementations::UsbPhyProbe phy(memory,delay);
+    if (!probeUsbPhy(phy,memory,result)) fail();
     hdmi::managed::DisplayPs displayPs(memory,delay);
     stage(2);
     if (!displayPs.prepare(div0,div1,ioMultiplier)) fail();
@@ -203,8 +209,6 @@ extern "C" [[noreturn]] void dubi_standalone_main(const std::uint8_t* bytes) {
     if (commands->registerCommands(managedService)!=service::defs::CommandRegistrationStatus::Success) fail();
     managedService.seal();
 
-    diagnostics::implementations::UsbPhyProbe phy(memory,delay);
-    if (!probeUsbPhy(phy,memory,result)) fail();
     ZturnSystemStatus system(memory,false);
     diagnostics::implementations::UsbControlRequests control(usbIdentity,zynq::platform::defs::zturnV1UsbPower,true,true);
     CooperativeExecutor executor;
@@ -225,7 +229,7 @@ extern "C" [[noreturn]] void dubi_standalone_main(const std::uint8_t* bytes) {
     const auto kind=managedBoot->status().active==JournalSlot::A ?
         discovery::defs::ApplicationKind::ApplicationA : discovery::defs::ApplicationKind::ApplicationB;
     discovery::implementations::DeviceDiscovery discovery(
-        {"zturn-v1-standalone","MYIR Z-turn V1","1.1.0",kind},{1,0,512,128,24,2},registry,system);
+        {"zturn-v1-standalone","MYIR Z-turn V1","1.1.1",kind},{1,0,512,128,24,2},registry,system);
     session::implementations::SessionCoordinator sessions(manager,events,hostPool,link);
     wire::implementations::ProtocolDispatcher dispatcher(manager,manager,discovery,events);
     static wire::implementations::BulkStreamAdapter bulk(sessions,dispatcher);

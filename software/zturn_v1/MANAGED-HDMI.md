@@ -56,6 +56,12 @@ USB detach/reattach and a return to Golden or A.
 ## Startup and health
 
 The existing signed handoff/armed startup watchdog is adopted first.
+The USB PHY probe pulses MIO51, the board-wide reset shared by HDMI, USB
+and Ethernet. Therefore it must run exactly once **before** display setup.
+Version 1.1.0 ran this probe after the transmitter readback; the later
+reset could clear the verified HDMI configuration while the trial still
+confirmed. Version 1.1.1 fixes that ordering. USB enumeration/reconnect
+uses controller-local reset only; it must not pulse MIO51.
 The application sets up the display-specific PS clocks, expands and hashes
 the data, programs PCAP with PL isolated, waits for DMA and configuration
 completion, then releases PL and initializes the existing SiI9022A driver.
@@ -69,7 +75,7 @@ mailbox address. An optional XSDB memory read (not a JTAG download) may help
 while the application is active. The mailbox is not retained across reset.
 Words: magic (HDMI), version 2, stage, mode, PCAP error/status/interrupts,
 I2C frequency, TX error/register/expected-actual, first I2C error, shutdown
-verified. Stages: 1 adopt handoff, 2 display clocks, 3 expand/hash, 4 PCAP,
+verified. Stages: 1 adopt handoff/shared reset and USB PHY probe, 2 display clocks, 3 expand/hash, 4 PCAP,
 5 I2C/TX, 6 management/USB, 7 confirmed. Failure sets the high bit of stage
 and requests reset. The existing unconfirmed trial policy limits attempts
 and preserves the confirmed fallback.
